@@ -1,35 +1,51 @@
-# Screening Log: Digital Product Passport Architectures in Practice
+# Screening log: "A Literature Review of Digital Product
+Passport Architectures"
 
-Supplementary data for the paper *"A Literature Review of Digital Product Passport~Architectures"*
+Search and screening log for the literature search (Fig. 1 of the paper). Search date: 2026-12-07.
 
-## Content
+## Files
 
-`Screening_process.xlsx` documents the literature search and selection, following the flow shown in Fig. 2 of the paper.
+| File | Content |
+|---|---|
+| `0_summary.csv` | Record counts per stage (matches Fig. 1) |
+| `1_sources_and_queries.csv` | Databases, filters, and exact queries |
+| `2_all_records.csv` | All 554 identified records, with deduplication decision |
+| `3_deduplicated.csv` | 364 unique records screened on title/abstract |
+| `4_excluded_title_abstract.csv` | 246 records excluded at screening |
+| `5_excluded_eligibility.csv` | 111 records excluded at eligibility |
+| `6_eligible_and_included.csv` | 7 eligible approaches: 5 included, 2 not representative of their technology stack |
 
-| Tab | Content | n |
+Records are linked across files by `Record_ID` (`R…`); `Raw_ID` (`S…`) identifies the raw export rows in `2_all_records.csv`.
+
+## Inclusion criteria
+
+| Code | Criterion | Stage |
 |---|---|---|
-| 1 Sources & queries | Databases, search dates, filters, queries, records per source; selection flow with counts | 554 |
-| 2 All records | All exported records with source, abstract, DOI and deduplication status | 554 |
-| 3 Deduplicated | Records after duplicate removal, with the databases each was found in | 364 |
-| 4 Excluded T-A | Records excluded at title/abstract screening, with code and reason | 246 |
-| 5 Excluded elig. | Records excluded at eligibility, with code and reason | 111 |
-| 6 Eligible + included | Eligible approaches, layer mapping, maturity and selection rationale; included approaches highlighted | 7 / 5 |
-
-## Method in brief
-
-- **Search (7 Dec 2026):** Lens.org, IEEE Xplore, ACM Digital Library, Web of Science; 2022–2026; English.
-- **Deduplication:** by DOI and normalised title; the peer-reviewed version is kept where a preprint also exists.
-- **Screening and eligibility:** on titles and abstracts.
-- **Selection:** one approach per technology family (data space, AAS, blockchain, self-sovereign identity, GS1/EPCIS). Families are assigned by where DPP data primarily resides. Within a family, the approach covering the most layers is kept, with ties broken by implementation maturity, peer-reviewed venue and recency.
+| IC1 | Reports a concrete DPP system architecture | Screening |
+| IC2 | Includes an implementation (prototype, deployed system, or code) | Eligibility |
+| IC3 | Describes technologies for at least 4 of the 5 layers of the common model | Eligibility |
 
 ## Exclusion codes
 
-| Code | Stage | Meaning |
+| Code | Reason | Stage |
 |---|---|---|
-| E1 | Title/abstract | Not about DPPs |
-| E2 | Title/abstract | No DPP system architecture (conceptual, policy, adoption, data-model or sector study) |
-| E3 | Title/abstract | Review or survey |
-| E4 | Both | Not peer-reviewed or no paper |
-| E5 | Eligibility | No implementation (IC2) |
-| E6 | Eligibility | Fewer than 4 of 5 layers (IC3); includes records without an abstract whose title does not indicate a multi-layer implementation |
-| E8 | Eligibility | Superseded version of another record |
+| E1 | Not about DPPs | Screening |
+| E2 | No DPP system architecture (conceptual, policy, adoption, data-model, or sector study); fails IC1 | Screening |
+| E3 | Review or survey without original work | Screening |
+| E4 | Not peer-reviewed, or no paper available | Screening, Eligibility |
+| E5 | No implementation; fails IC2 | Eligibility |
+| E6 | Fewer than 4 of 5 layers covered; fails IC3 | Eligibility |
+| E8 | Superseded version of another record | Eligibility |
+
+## Selection of included approaches
+
+From the eligible approaches, one representative is selected per technology stack:
+
+1. Most layers of the common model covered.
+2. Ties: maturity of the implementation.
+
+The 2 non-representative records (R060, R320) are listed in `6_eligible_and_included.csv`. Fig. 1 counts them with the eligibility exclusions (111 + 2 = 113).
+
+## Layers of the common model
+
+Semantic · Traceability · Exchange & storage · Access control & regulatory · Identity & trust
