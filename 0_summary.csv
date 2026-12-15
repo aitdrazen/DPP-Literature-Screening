@@ -1,0 +1,11 @@
+Selection step,n,Where
+Records identified,554,2_all_records.csv
+Duplicates removed,190,"186 identical records + 4 other versions of the same paper (2_all_records.csv, column Deduplication)"
+Records screened (title/abstract),364,3_deduplicated.csv
+Excluded at title/abstract,246,4_excluded_title_abstract.csv
+Records assessed for eligibility,118,
+Excluded at eligibility,111,5_excluded_eligibility.csv
+Eligible approaches,7,6_eligible_and_included.csv
+Not representative of stack,2,6_eligible_and_included.csv
+Included approaches,5,6_eligible_and_included.csv
+Note,,Fig. 1 counts the 2 records not representative of their stack with the eligibility exclusions (111 + 2 = 113); eligibility 118 - 113 = 5 included
