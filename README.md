@@ -1,6 +1,6 @@
-# Screening log: DPP architecture review
+# Screening log: A Literature Review of Digital Product Passport Architectures
 
-Search and screening log for the PRISMA-based literature search (Fig. 1 of the paper). Search date: 2026-12-07.
+Search and screening log for the literature search (Fig. 1 of the paper).
 
 ## Files
 
