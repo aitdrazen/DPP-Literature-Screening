@@ -1,8 +1,8 @@
-Stage,n,Breakdown / file			
-Records identified,554,2_all_records.csv			
-Excluded: duplicates (DOI, title),192,"186 identical records + 6 earlier versions of the same work (2_all_records.csv, column Deduplication)"			
-Records screened (title/abstract),362,3_deduplicated.csv			
-Excluded at screening,248,No DPP system (E2) 177	 reviews (E3) 32	 not peer-reviewed or no paper (E4) 38	 off-topic (E1) 1 (4_excluded_title_abstract.csv)
-Records assessed for eligibility,114,			
-Excluded at eligibility,109,No implementation (E5) 27	 fewer than 4 of 5 layers (E6) 80 (5_excluded_eligibility.csv)	 not representative of stack 2 (6_eligible_and_included.csv)	
-Included,5,"6_eligible_and_included.csv, Status = Included"			
+Stage,n,Breakdown / file
+Records identified,554,2_all_records.csv
+"Excluded: duplicates (DOI, title)",192,"186 identical records + 6 earlier versions of the same work (2_all_records.csv, column Deduplication)"
+Records screened (title/abstract),362,3_deduplicated.csv
+Excluded at screening,248,No DPP system (E2) 177; reviews (E3) 32; not peer-reviewed or no paper (E4) 38; off-topic (E1) 1 (4_excluded_title_abstract.csv)
+Records assessed for eligibility,114,
+Excluded at eligibility,109,No implementation (E5) 27; fewer than 4 of 5 layers (E6) 80 (5_excluded_eligibility.csv); not representative of stack 2 (6_eligible_and_included.csv)
+Included,5,"6_eligible_and_included.csv, Status = Included"
